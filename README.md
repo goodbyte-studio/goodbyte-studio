@@ -12,7 +12,7 @@ Goodbyte Studio is an independent software studio exploring tools for creativity
 
 | Project | What it does | Explore |
 | :--- | :--- | :--- |
-| **NovelForge** | Local-first novel-writing and worldbuilding studio for Windows. | [Repository](https://github.com/goodbyte-studio/NovelForge) · [Website](https://goodbyte-studio.github.io/NovelForge/) |
+| **NovelForge** | Local-first novel-writing and worldbuilding studio for Windows, macOS and Linux. | [Repository](https://github.com/goodbyte-studio/NovelForge) · [Website](https://goodbyte-studio.github.io/NovelForge/) |
 | **Manim Studio** | Browser-based mathematical animation workspace, built on ideas from Manim Community. | [Repository](https://github.com/goodbyte-studio/manim) |
 | **Magic Apply** | Open-source job application assistant that runs locally. | [Repository](https://github.com/goodbyte-studio/Magic-Apply-Jobs) · [Website](https://goodbyte-studio.github.io/Magic-Apply-Jobs/) |
 
